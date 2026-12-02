@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Athira 👋
 
-<!--
-**athirarajanvpm/athirarajanvpm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Developer | Software Engineer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Experienced Java Developer
+- ☕ Java | Spring | Hibernate | JSP | Servlets
+- 🗄️ MySQL | REST APIs
+- 🏥 Healthcare Application Development
+- 🌱 Currently exploring modern Java, Spring Boot and AI integration
+- 🚀 Always learning and building new things.
+
+### Technical Skills
+Java | Spring | Hibernate | JSP | Servlets | MySQL | REST API | Git
+
